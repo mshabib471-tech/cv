@@ -31,7 +31,6 @@ export function triggerFileDownload(urlOrBlob: Blob | string, filename: string):
   a.style.display = 'none';
   a.href = url;
   a.download = filename;
-  a.target = '_blank';
   a.rel = 'noopener noreferrer';
   document.body.appendChild(a);
 
