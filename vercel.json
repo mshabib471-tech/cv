@@ -1,6 +1,1 @@
-{
-  "framework": "vite",
-  "buildCommand": "npm run build",
-  "outputDirectory": "dist",
-  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
-}
+{"framework":null,"buildCommand":null,"outputDirectory":".","cleanUrls":true,"rewrites":[{"source":"/templates","destination":"/index.html"}]}
